@@ -1,6 +1,6 @@
-#Emporium Python Capstone
+# Capstone_2
 
-#Student: Deondre Epps
+# Emporium Python Capstone
 
 Territory
 Massachusetts (MA) Connecticut (CT)
