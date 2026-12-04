@@ -10,25 +10,28 @@ This project analyzes Emporium sales data for Massachusetts and Connecticut stor
 
 The analysis focuses on:
 
-Territory Overview
-Monthly Revenue Trends
-Store Rankings
-Top Rewards Shoppers
-Category Performance
-Marketing Budget Recommendations
-Technologies Used
-Python
-Pandas
-NumPy
-Matplotlib
-Jupyter Notebook
-Files
-StoreSales.csv
-StoreDetail.csv
-Products.csv
-ProductCategories.csv
-customer_list.csv
-Visualizations
+Territory Overview:
+Monthly Revenue Trends,
+Store Rankings,
+Top Rewards Shoppers,
+Category Performance,
+Marketing Budget Recommendations.
+
+Technologies Used:
+Python,
+Pandas,
+NumPy,
+Matplotlib,
+Jupyter Notebook.
+
+Files:
+StoreSales.csv,
+StoreDetail.csv,
+Products.csv,
+ProductCategories.csv,
+customer_list.csv.
+
+Visualizations:
 Monthly Revenue Trend
 Shows revenue performance over time.
 
